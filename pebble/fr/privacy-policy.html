@@ -35,7 +35,7 @@
   <div class="card">
     <h2>Aperçu</h2>
     <p>Intendant est une application de comptabilité personnelle minimaliste et <strong>100 % hors ligne</strong>. Notre promesse est simple : vos données financières restent sur votre appareil. La présente politique de confidentialité explique le peu de données que traite l'application et la manière dont elle le fait.</p>
-    <p>La comptabilité, les données et les rappels fonctionnent <strong>100 % hors ligne</strong>. L'application ne se connecte au réseau qu'au moment où vous achetez ou restaurez « Intendant Pro » via StoreKit&nbsp;2 d'Apple.</p>
+    <p>La comptabilité, les données et les rappels fonctionnent <strong>100 % hors ligne</strong>. La seule utilisation du réseau par l'application consiste à consulter les informations produit d'« Intendant Pro » auprès de l'App Store via StoreKit&nbsp;2 d'Apple, ainsi qu'à acheter ou restaurer Pro ; vos données comptables ne sont jamais transmises.</p>
   </div>
 
   <div class="card">
@@ -52,13 +52,13 @@
 
   <div class="card">
     <h2>Données que vous saisissez (stockées localement)</h2>
-    <p>Les seules données conservées par l'application sont celles que vous saisissez vous-même : transactions, catégories, comptes, étiquettes, budgets, factures récurrentes, modèles rapides ainsi que les photos de reçus ou de pièces jointes. Toutes ces données sont stockées <strong>exclusivement</strong> dans le bac à sable local de l'application (SwiftData) sur votre appareil et ne quittent jamais votre appareil durant le fonctionnement de l'application.</p>
+    <p>Les seules données conservées par l'application sont celles que vous saisissez vous-même : transactions, catégories, comptes, étiquettes, budgets, factures récurrentes, modèles rapides ainsi que les photos de reçus ou de pièces jointes. Toutes ces données sont stockées <strong>uniquement</strong> sur votre appareil : les données comptables résident dans une base SwiftData située dans le conteneur App Group partagé par l'application et son widget, tandis que les photos jointes et les sauvegardes locales résident dans le bac à sable de l'application. Ces données ne quittent jamais votre appareil durant le fonctionnement de l'application.</p>
   </div>
 
   <div class="card">
     <h2>Stockage de vos données</h2>
     <ul>
-      <li><strong>Sur l'appareil :</strong> les données sont stockées localement avec SwiftData dans le bac à sable de l'application.</li>
+      <li><strong>Sur l'appareil :</strong> les données comptables sont stockées avec SwiftData dans le conteneur App Group de votre appareil (partagé par l'application et son widget) ; les pièces jointes et les sauvegardes locales sont stockées dans le bac à sable de l'application.</li>
       <li><strong>Aucune synchronisation cloud :</strong> l'application n'effectue aucune synchronisation dans le cloud.</li>
       <li><strong>Sauvegardes de l'appareil :</strong> si vous activez la sauvegarde iCloud ou une sauvegarde sur ordinateur, les données de l'application peuvent être incluses dans cette sauvegarde au niveau du système. Cela est entièrement contrôlé par vous dans les réglages iOS, et non par l'application.</li>
       <li><strong>Sauvegarde automatique locale (Pro) :</strong> des instantanés quotidiens sont conservés dans le bac à sable de l'application (les 7 derniers par défaut). Ils sont également stockés uniquement en local.</li>
@@ -69,15 +69,14 @@
     <h2>Autorisations demandées et leur objet</h2>
     <ul>
       <li><strong>Microphone et reconnaissance vocale :</strong> uniquement pour la saisie vocale. La voix est transcrite sur l'appareil (SFSpeechRecognizer d'Apple) et n'est pas envoyée en ligne. En cas de refus, la saisie au clavier fonctionne toujours.</li>
-      <li><strong>Caméra / Photos :</strong> uniquement pour joindre des reçus ou des factures ; les photos sont stockées localement. En cas de refus, les pièces jointes restent facultatives et tout le reste fonctionne.</li>
       <li><strong>Notifications :</strong> uniquement pour des rappels locaux (dépassement de budget, échéance de facture récurrente, rappel quotidien). Ce sont des notifications locales planifiées sur votre appareil — aucun envoi depuis un serveur. En cas de refus, les rappels dans l'application restent actifs.</li>
     </ul>
     <p>Chaque autorisation n'est demandée qu'à la première utilisation de la fonction concernée, avec une explication. Refuser une autorisation ne limite que cette fonction et ne bloque jamais la comptabilité de base.</p>
   </div>
 
   <div class="card">
-    <h2>La seule activité réseau : achats et restauration</h2>
-    <p>La seule connexion réseau de l'application sert à acheter ou restaurer « Intendant Pro » via StoreKit&nbsp;2 d'Apple. Le traitement des paiements, les transactions et les reçus sont entièrement gérés par Apple. Intendant ne voit, ne reçoit et ne stocke jamais vos informations de paiement, vos coordonnées bancaires ou votre adresse de facturation. Après un achat, le droit est vérifié localement sur votre appareil et fonctionne hors ligne.</p>
+    <h2>La seule activité réseau : consultation des produits, achats et restauration</h2>
+    <p>La seule connexion réseau de l'application s'effectue avec l'App Store via StoreKit&nbsp;2 d'Apple : au démarrage, elle consulte le nom et le prix d'« Intendant Pro » ; elle sert également à acheter ou restaurer Pro. Le traitement des paiements, les transactions et les reçus sont entièrement gérés par Apple. La consultation des produits et le processus d'achat ne transmettent aucune de vos données comptables. Intendant ne voit, ne reçoit et ne stocke jamais vos informations de paiement, vos coordonnées bancaires ou votre adresse de facturation. Après un achat, le droit est vérifié localement sur votre appareil et fonctionne hors ligne.</p>
   </div>
 
   <div class="card">
@@ -92,7 +91,7 @@
 
   <div class="card">
     <h2>Vos droits</h2>
-    <p>Vous avez le contrôle total de vos données : vous pouvez les exporter (JSON/CSV), supprimer des entrées individuelles ou tout effacer à tout moment. Vous pouvez également révoquer à tout moment les autorisations relatives au microphone, à la reconnaissance vocale, à l'appareil photo/aux photos et aux notifications dans les Réglages iOS.</p>
+    <p>Vous avez le contrôle total de vos données : vous pouvez les exporter (JSON/CSV), supprimer des entrées individuelles ou tout effacer à tout moment. Vous pouvez également révoquer à tout moment les autorisations relatives au microphone, à la reconnaissance vocale et aux notifications dans les Réglages iOS.</p>
     <p>Pour toute demande, question ou réclamation relative à la confidentialité — par exemple concernant l'accès, la rectification ou la suppression de vos données —, écrivez-nous à <a href="mailto:selfiearts@163.com">selfiearts@163.com</a> et nous répondrons sous 30 jours. Nous vous aiderons dans la mesure du possible, même si vos données sont stockées uniquement sur votre appareil. Si vous résidez dans l'EEE, au Royaume-Uni ou dans une autre région dotée d'une législation sur la protection des données, vous avez également le droit de déposer une réclamation auprès de votre autorité de contrôle.</p>
   </div>
 

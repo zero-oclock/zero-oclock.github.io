@@ -35,7 +35,7 @@
   <div class="card">
     <h2>Overview</h2>
     <p>Steward is a minimalist, <strong>offline-first</strong> personal bookkeeping app. Our core promise is simple: your financial data stays on your device. This Privacy Policy explains what little data the app handles and how.</p>
-    <p>Core bookkeeping, data, and reminders operate <strong>100% offline</strong>. The only time the app connects to the network is when you purchase or restore Steward Pro through Apple's StoreKit&nbsp;2.</p>
+    <p>Core bookkeeping, data, and reminders operate <strong>100% offline</strong>. The app's only network use is looking up Steward Pro product information from the App Store through Apple's StoreKit&nbsp;2, and purchasing or restoring Pro; your bookkeeping data is never transmitted.</p>
   </div>
 
   <div class="card">
@@ -52,13 +52,13 @@
 
   <div class="card">
     <h2>Data you enter (stored locally)</h2>
-    <p>The only data the app holds is what you enter yourself: transactions, categories, accounts, tags, budgets, recurring bills, quick templates, and any receipt or attachment photos. All of it is stored <strong>solely</strong> in the app's local sandbox (SwiftData) on your device, and never leaves your device as part of the app's operation.</p>
+    <p>The only data the app holds is what you enter yourself: transactions, categories, accounts, tags, budgets, recurring bills, quick templates, and any receipt or attachment photos. All of it is stored <strong>only</strong> on your device: bookkeeping data lives in a SwiftData database in the App Group container shared by the app and its widget, while attachment photos and local backups live in the app's sandbox. None of this data leaves your device as part of the app's operation.</p>
   </div>
 
   <div class="card">
     <h2>How your data is stored</h2>
     <ul>
-      <li><strong>On-device:</strong> data is stored locally using SwiftData in the app sandbox.</li>
+      <li><strong>On-device:</strong> bookkeeping data is stored with SwiftData in the App Group container on your device (shared by the app and its widget); attachments and local backups are stored in the app sandbox.</li>
       <li><strong>No cloud sync:</strong> the app performs no cloud synchronization of any kind.</li>
       <li><strong>Device backups:</strong> if you enable iCloud Backup or a computer backup, the app's data may be included in that system-level backup. That is controlled entirely by you through your iOS settings, not by the app.</li>
       <li><strong>Local automatic backup (Pro):</strong> daily snapshots are kept in the app sandbox (the last 7 by default). These are also stored locally only.</li>
@@ -69,15 +69,14 @@
     <h2>Permissions we request and why</h2>
     <ul>
       <li><strong>Microphone &amp; Speech Recognition:</strong> used only for voice entry. Speech is transcribed on-device (Apple's SFSpeechRecognizer) and is not uploaded. If you decline, text entry still works normally.</li>
-      <li><strong>Camera / Photos:</strong> used only to attach receipts or invoices; photos are stored locally. If you decline, attachments remain optional and everything else still works.</li>
       <li><strong>Notifications:</strong> used only for local reminders (budget overrun, recurring bill due, daily nudge). These are local notifications scheduled on your device — there is no server push. If you decline, in-app reminders still work.</li>
     </ul>
     <p>Every permission is requested only when the feature is first used, with an explanation. Declining a permission degrades only that feature and never blocks core bookkeeping.</p>
   </div>
 
   <div class="card">
-    <h2>The only network activity: purchases and restore</h2>
-    <p>The app's sole network connection is for purchasing or restoring Steward Pro via Apple's StoreKit&nbsp;2. Payment processing, transactions, and receipts are handled entirely by Apple. Steward never sees, receives, or stores your payment information, credit-card details, or billing address. After a purchase, the entitlement is verified locally on your device and works offline.</p>
+    <h2>The only network activity: product lookup, purchases and restore</h2>
+    <p>The app's sole network connection is with the App Store through Apple's StoreKit&nbsp;2: at launch it looks up the name and price of Steward Pro, and it is also used to purchase or restore Pro. Payment processing, transactions, and receipts are handled entirely by Apple. The product lookup and purchase flows do not transmit your bookkeeping data. Steward never sees, receives, or stores your payment information, credit-card details, or billing address. After a purchase, the entitlement is verified locally on your device and works offline.</p>
   </div>
 
   <div class="card">
@@ -92,7 +91,7 @@
 
   <div class="card">
     <h2>Your rights</h2>
-    <p>You have full control over your data: you can export it (JSON/CSV), delete individual entries, or clear everything at any time. You can also revoke the microphone, speech recognition, camera/photos and notification permissions at any time in iOS Settings.</p>
+    <p>You have full control over your data: you can export it (JSON/CSV), delete individual entries, or clear everything at any time. You can also revoke the microphone, speech recognition and notification permissions at any time in iOS Settings.</p>
     <p>If you have a privacy request, question or complaint — for example about access to, correction or deletion of your data — contact us at <a href="mailto:selfiearts@163.com">selfiearts@163.com</a> and we will respond within 30 days. We will help wherever we can, even though your data is stored only on your device. If you are in the EEA, the UK or another region with data protection law, you also have the right to lodge a complaint with your local supervisory authority.</p>
   </div>
 
