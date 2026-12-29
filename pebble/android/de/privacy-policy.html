@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verwalter — Datenschutzerklärung</title>
+<style>
+  :root { --accent: #2ECC8F; --text: #1a1f24; --muted: #5b6570; --line: #e6e9ec; --bg: #ffffff; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Noto Sans", sans-serif; color: var(--text); background: #f5f6f8; line-height: 1.75; font-size: 16px; }
+  header { text-align: center; padding: 40px 20px 28px; background: var(--bg); border-bottom: 1px solid var(--line); }
+  header h1 { margin: 0; font-size: 24px; font-weight: 700; }
+  header .sub { color: var(--muted); margin-top: 8px; font-size: 14px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 64px; }
+  .card { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 24px 22px; margin-top: 18px; }
+  .card h2 { font-size: 18px; margin: 0 0 12px; color: var(--accent); }
+  .card h3 { font-size: 15.5px; margin: 18px 0 6px; }
+  .card p, .card li { margin: 8px 0; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  .muted { color: var(--muted); }
+  .date { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+  a { color: var(--accent); }
+  strong { font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Verwalter — Datenschutzerklärung</h1>
+  <div class="sub">Stand: 1. November 2026</div>
+</header>
+
+<div class="wrap">
+
+  <div class="card">
+    <h2>Überblick</h2>
+    <p>Verwalter ist eine minimalistische, <strong>lokal ausgerichtete</strong> Buchhaltungs-App. Unser Kernversprechen ist einfach: Deine Buchhaltungsdaten bleiben auf deinem Gerät. Diese Datenschutzerklärung erläutert, welche Daten die App verarbeitet und wie.</p>
+    <p>Das Speichern, Abfragen und Erinnern von Buchhaltungsdaten erfolgt <strong>vollständig offline</strong>. Die App stellt nur in folgenden Fällen eine Netzwerkverbindung her: 1) wenn du „Verwalter Pro“ über Google Play kaufst oder wiederherstellst; 2) wenn weder die System-Spracherkennung noch die geräteinterne Erkennung verfügbar ist und keine Cloud-Spracherkennung zur Verfügung steht, um das Offline-Sprachmodell für die aktuelle Sprache herunterzuladen; oder 3) wenn du die Spracherkennung verwendest und der System- oder Cloud-Sprachdienst eine Netzwerkverbindung herstellt. Wie Sprachaufnahmen verarbeitet werden, erfährst du unten.</p>
+  </div>
+
+  <div class="card">
+    <h2>Informationen, die wir nicht erheben</h2>
+    <p>Verwalter betreibt keinen Backend-Server und erhebt oder speichert deine Buchhaltungsdaten nicht. Die Spracherkennung kann von einem System- oder Drittanbieter-Sprachdienst verarbeitet werden (siehe unten). Wir verkaufen deine Buchhaltungsdaten nicht und teilen sie nicht mit Dritten. Konkret:</p>
+    <ul>
+      <li>Kein Konto- oder Anmeldesystem.</li>
+      <li>Die App erhebt keine Gerätekennungen und keine Werbekennungen.</li>
+      <li>Kein Analyse-SDK und kein Werbe-SDK. Außer Google Play Billing, dem System-Sprachdienst und Diensten, die für die Spracherkennung erforderlich sind, sind keine weiteren Netzwerk-SDKs von Drittanbietern integriert.</li>
+      <li>Die App betreibt keinen Backend-Server und keine Cloud-Datenbank.</li>
+      <li>Keine Erhebung von Kontakten, Standort- oder Browserdaten.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Von dir eingegebene Daten (nur lokal gespeichert)</h2>
+    <p>Die einzigen Daten, die die App speichert, sind die von dir eingegebenen Inhalte: Transaktionen, Kategorien, Konten, Tags, Budgets, wiederkehrende Rechnungen, Schnellvorlagen sowie Beleg- oder Anhangsphotos. Alle diese Buchhaltungsdaten werden <strong>ausschließlich</strong> in der lokalen App-Sandbox (Room) auf deinem Gerät gespeichert und niemals auf einen Verwalter-Server hochgeladen. Wie Sprachaufnahmen verarbeitet werden, erfährst du unter „Berechtigungen, die wir anfragen – und warum“.</p>
+  </div>
+
+  <div class="card">
+    <h2>Wie deine Daten gespeichert werden</h2>
+    <ul>
+      <li><strong>Auf dem Gerät:</strong> Die Daten werden mit Room in der App-Sandbox gespeichert; Anhänge und lokale Backups werden ebenfalls im privaten Speicher der App aufbewahrt.</li>
+      <li><strong>Sicherheit:</strong> Deine Daten liegen in der privaten Sandbox der App und sind durch die App-Sandbox-Isolation von Android sowie die Displaysperre und Speicherverschlüsselung deines Geräts geschützt. Verwalter überträgt deine Buchhaltungsdaten nicht über das Netzwerk.</li>
+      <li><strong>Keine Cloud-Synchronisierung:</strong> Die App führt keinerlei Cloud-Synchronisierung durch.</li>
+      <li><strong>Geräte-Backups:</strong> Wenn du ein systemweites Backup (z. B. Google Drive oder die Cloud-Sicherung deines Geräteherstellers) oder ein Computer-Backup aktivierst, können App-Daten in diesem systemweiten Backup enthalten sein. Dies steuerst du vollständig über die Android-Einstellungen und nicht über die App.</li>
+      <li><strong>Lokales automatisches Backup (Pro):</strong> Tägliche Snapshots werden in der App-Sandbox aufbewahrt (standardmäßig die letzten 7). Auch diese werden nur lokal gespeichert.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Berechtigungen, die wir anfragen – und warum</h2>
+    <ul>
+      <li><strong>Mikrofon &amp; Spracherkennung:</strong> Nur für die Spracheingabe. Sprache kann vom System-Sprachdienst, von der geräteinternen Erkennung oder vom lokalen Offline-Modell der App verarbeitet werden. Der System- oder Cloud-Sprachdienst kann eine Netzwerkverbindung herstellen und Audio zur Transkription an seinen Anbieter übertragen (auf den meisten Google-Play-Geräten ist dieser Anbieter Google); die Verarbeitung unterliegt der Datenschutzerklärung des Anbieters. Verwalter speichert kein Audio. Wenn du die Mikrofonberechtigung ablehnst, funktioniert die Texteingabe weiterhin.</li>
+      <li><strong>Anhänge:</strong> Du wählst Beleg- oder Rechnungsbilder über die Android-Systemdatei-/Fotowahl aus. Die App liest nur die von dir ausgewählten Bilder und speichert sie lokal; sie fordert keine Kamera- oder Speicherberechtigungen an. Wenn du keine auswählst, bleiben Anhänge optional und alles andere funktioniert weiterhin.</li>
+      <li><strong>Mitteilungen:</strong> Nur für lokale Erinnerungen (Budgetüberschreitung, fällige wiederkehrende Rechnung, tägliche Erinnerung). Dies sind lokale Benachrichtigungen auf deinem Gerät – es gibt keinen Server-Push. Wenn du ablehnst, funktionieren die In-App-Erinnerungen weiterhin.</li>
+      <li><strong>Netzwerkzugriff:</strong> Wird nur für die unten beschriebene Netzwerknutzung verwendet – Käufe und Wiederherstellung über Google Play, den Download des Offline-Sprachmodells und die Spracherkennung.</li>
+    </ul>
+    <p>Alle Laufzeitberechtigungen werden erst bei der ersten Nutzung der jeweiligen Funktion zusammen mit einer Erklärung angefragt. Die Ablehnung einer Berechtigung betrifft nur diese Funktion und blockiert die Kernbuchhaltung nicht.</p>
+  </div>
+
+  <div class="card">
+    <h2>Netzwerknutzung: Kauf/Wiederherstellung, Offline-Modell-Download und Spracherkennung</h2>
+    <p>Die App stellt nur in folgenden Fällen eine Netzwerkverbindung her:</p>
+    <p>1) <strong>Kauf oder Wiederherstellung von „Verwalter Pro“ über Google Play:</strong> Zahlungsabwicklung, Transaktionen und Belege werden vollständig von Google verarbeitet. Verwalter sieht, empfängt oder speichert deine Zahlungsinformationen, Kartendaten oder Rechnungsadresse nicht. Nach dem Kauf wird die Berechtigung lokal auf deinem Gerät verifiziert und funktioniert offline.</p>
+    <p>2) <strong>Download des Offline-Sprachmodells:</strong> Wenn weder die System-Spracherkennung noch die geräteinterne Erkennung verfügbar ist und keine Cloud-Spracherkennung zur Verfügung steht, lädt die App das Offline-Sprachmodell für die aktuelle Sprache von der offiziellen Vosk-Modelladresse (alphacephei.com) herunter. Der Download lädt nur Modelldateien herunter; er überträgt und lädt keine Buchhaltungsdaten oder Audio hoch, und die Erkennung läuft vollständig auf dem Gerät.</p>
+    <p>3) <strong>Spracherkennung:</strong> Wenn du die Spracherkennung verwendest, kann der System- oder Cloud-Sprachdienst eine Netzwerkverbindung herstellen und Audio zur Transkription an seinen Anbieter übertragen (auf den meisten Google-Play-Geräten ist dieser Anbieter Google); es gilt die Datenschutzerklärung des Anbieters. Verwalter speichert kein Audio.</p>
+  </div>
+
+  <div class="card">
+    <h2>Datenspeicherung und -löschung</h2>
+    <ul>
+      <li>Deine Daten bleiben auf deinem Gerät, bis du sie löschst.</li>
+      <li>Gelöschte Einträge werden in einen Papierkorb verschoben und <strong>30 Tage</strong> aufbewahrt, danach dauerhaft gelöscht. Du kannst sie jederzeit wiederherstellen oder endgültig löschen.</li>
+      <li>„Alle Daten löschen“ löscht die lokalen Daten sofort und dauerhaft.</li>
+      <li>Das Deinstallieren der App entfernt die App samt ihren Sandbox-Daten.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Deine Rechte</h2>
+    <p>Du hast die volle Kontrolle über deine Daten: Du kannst sie jederzeit über das Android-Teilen-Menü exportieren (JSON/CSV), einzelne Einträge löschen oder alles löschen. Außerdem kannst du die Berechtigungen für Mikrofon und Mitteilungen jederzeit in den Android-Einstellungen widerrufen. Da die App keine Kopie deiner Buchhaltungsdaten auf einem Server aufbewahrt, gibt es nichts, was du bei uns anfordern könntest – deine Daten gehören dir und bleiben bei dir. Die App speichert kein Sprach-Audio.</p>
+    <p>Bei datenschutzbezogenen Anliegen, Fragen oder Beschwerden – etwa zu Auskunft, Berichtigung oder Löschung deiner Daten – schreib uns an <a href="mailto:selfiearts@163.com">selfiearts@163.com</a>. Wir antworten innerhalb von 30 Tagen und helfen, soweit uns das möglich ist, auch wenn deine Daten nur auf deinem Gerät gespeichert sind. Wenn du im EWR, im Vereinigten Königreich oder in einer anderen Region mit Datenschutzrecht lebst, hast du außerdem das Recht, dich bei deiner Datenschutzaufsichtsbehörde zu beschweren.</p>
+  </div>
+
+  <div class="card">
+    <h2>Datenschutz von Kindern</h2>
+    <p>Verwalter richtet sich nicht an Kinder unter 13 Jahren (oder das in deiner Region geltende Alter), und wir erheben wissentlich keine personenbezogenen Daten von Kindern. Die App erstellt keine Kinderkonten und erhebt keine personenbezogenen Daten von Kindern; die Spracherkennung kann Drittanbieter-Sprachdienste umfassen (siehe oben). Wenn du glaubst, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktiere uns bitte; wir ergreifen dann geeignete Maßnahmen.</p>
+  </div>
+
+  <div class="card">
+    <h2>Änderungen dieser Erklärung</h2>
+    <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen treten mit der Veröffentlichung in Kraft; das Datum oben gibt den aktuellen Stand wieder. Wir empfehlen, sie regelmäßig zu prüfen.</p>
+  </div>
+
+  <div class="card">
+    <h2>Kontakt</h2>
+    <p>Die App Verwalter wird von Suyun Lin, einem unabhängigen Entwickler, entwickelt und betrieben. Bei Fragen zu dieser Erklärung oder zu deiner Privatsphäre kontaktiere uns unter: <a href="mailto:selfiearts@163.com">selfiearts@163.com</a></p>
+  </div>
+
+  <div class="date">© 2026 Verwalter · Zuletzt aktualisiert: 1. November 2026</div>
+</div>
+</body>
+</html>

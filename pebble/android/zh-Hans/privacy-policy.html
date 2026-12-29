@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小管家 — 隐私政策</title>
+<style>
+  :root { --accent: #2ECC8F; --text: #1a1f24; --muted: #5b6570; --line: #e6e9ec; --bg: #ffffff; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans", "Noto Sans", sans-serif; color: var(--text); background: #f5f6f8; line-height: 1.8; font-size: 16px; }
+  header { text-align: center; padding: 40px 20px 28px; background: var(--bg); border-bottom: 1px solid var(--line); }
+  header h1 { margin: 0; font-size: 24px; font-weight: 700; }
+  header .sub { color: var(--muted); margin-top: 8px; font-size: 14px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 64px; }
+  .card { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 24px 22px; margin-top: 18px; }
+  .card h2 { font-size: 18px; margin: 0 0 12px; color: var(--accent); }
+  .card h3 { font-size: 15.5px; margin: 18px 0 6px; }
+  .card p, .card li { margin: 8px 0; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  .muted { color: var(--muted); }
+  .date { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+  a { color: var(--accent); }
+  strong { font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>小管家 — 隐私政策</h1>
+  <div class="sub">生效日期：2026年11月1日</div>
+</header>
+
+<div class="wrap">
+
+  <div class="card">
+    <h2>概述</h2>
+    <p>小管家是一款极简的、<strong>本地优先</strong>的个人记账应用。我们的核心承诺很简单：你的记账数据始终留在你自己的设备上。本隐私政策说明本应用处理哪些数据、以及如何处理。</p>
+    <p>记账数据的存储、查询与提醒 <strong>完全离线</strong>运行。应用仅在以下情况联网：1）通过 Google Play 购买或恢复「小管家 Pro」；2）当系统语音识别与设备端识别均不可用，且没有可用的云端语音识别时，下载当前语言的离线语音模型；3）使用语音识别时，系统或云端语音服务可能联网。语音音频的处理见下文。</p>
+  </div>
+
+  <div class="card">
+    <h2>我们不收集的信息</h2>
+    <p>小管家不运营任何后端服务器，也不收集、存储你的记账数据。语音识别可能由系统或第三方语音服务处理，详见下文。我们不会出售或向任何第三方共享你的记账数据。具体而言：</p>
+    <ul>
+      <li>无账号体系、无需注册登录。</li>
+      <li>本应用不采集设备标识，也不采集广告标识符。</li>
+      <li>无统计 SDK、无广告 SDK；除 Google Play Billing、系统语音服务及语音识别所必需的服务外，不集成其他第三方网络 SDK。</li>
+      <li>本应用不运营后端服务器或云端数据库。</li>
+      <li>不收集通讯录、位置、浏览等数据。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>你录入的数据（仅存本机）</h2>
+    <p>应用持有的唯一数据，是你主动录入的内容：账目流水、分类、账户、标签、预算、周期账单、一键复记模板，以及发票/票据附件照片。所有这些记账数据都<strong>仅</strong>存储在你设备上应用的本地沙盒（Room）中，不会上传到本应用的服务器。语音音频的处理见「我们申请的权限及用途」。</p>
+  </div>
+
+  <div class="card">
+    <h2>数据如何存储</h2>
+    <ul>
+      <li><strong>本机存储：</strong>记账数据通过 Room 存储于应用沙盒内；附件与本地备份同样保存在应用私有存储中。</li>
+      <li><strong>安全保障：</strong>你的数据保存在应用私有沙盒内，受 Android 应用沙盒隔离机制以及设备自身的锁屏与存储加密保护。小管家不会通过网络传输你的记账数据。</li>
+      <li><strong>无云同步：</strong>应用不做任何形式的云同步。</li>
+      <li><strong>设备备份：</strong>若你开启了系统级备份（例如 Google Drive 或手机厂商云备份）或电脑备份，应用数据可能包含在系统级备份中。这完全由你在 Android 设置中自行控制，与本应用无关。</li>
+      <li><strong>本地自动备份（Pro）：</strong>每日快照保存在应用沙盒内（默认保留最近 7 份），同样仅存本机。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>我们申请的权限及用途</h2>
+    <ul>
+      <li><strong>麦克风与语音识别：</strong>仅用于语音记账。语音可能由系统语音服务、设备端识别或本机离线模型处理；系统或云端语音服务可能联网并将音频传输至其提供方进行转写（在多数 Google Play 设备上为 Google），其处理受该提供方隐私政策约束；小管家不保存音频。若你拒绝麦克风权限，文字输入不受影响。</li>
+      <li><strong>附件：</strong>通过 Android 系统文件/照片选择器选择发票或票据图片，应用仅读取你选中的图片并在本地保存；应用不申请相机或存储权限。若你不选择，附件功能为可选项，其余功能不受影响。</li>
+      <li><strong>通知：</strong>仅用于本地提醒（超支提醒、周期账单到期提醒、每日督促提醒）。这些是在你设备上排定的本地通知，无服务器推送。若你拒绝，应用内提醒仍有效。</li>
+      <li><strong>网络访问：</strong>仅用于下文所述的联网行为——通过 Google Play 购买与恢复、下载离线语音模型，以及语音识别。</li>
+    </ul>
+    <p>所有运行时权限均在你首次使用相关功能时才申请，并附用途说明。拒绝某权限只影响对应功能，绝不阻断核心记账。</p>
+  </div>
+
+  <div class="card">
+    <h2>联网行为：购买与恢复、离线模型下载与语音识别</h2>
+    <p>应用仅在以下情况联网：</p>
+    <p>1）<strong>通过 Google Play 购买或恢复「小管家 Pro」：</strong>支付处理、交易与收据均由 Google 完全处理，小管家不会看到、接收或存储你的支付信息、银行卡信息或账单地址；购买完成后权益在设备本地校验，离线也可正常使用。</p>
+    <p>2）<strong>下载离线语音模型：</strong>当系统语音识别与设备端识别均不可用，且没有可用的云端语音识别时，应用从 Vosk 官方模型地址（alphacephei.com）下载当前语言的离线语音模型。下载只获取模型文件，不携带、不上传你的记账数据或音频，识别全程在本机完成。</p>
+    <p>3）<strong>语音识别：</strong>当你使用语音识别时，系统或云端语音服务可能联网，并将音频传输至其提供方进行转写（在多数 Google Play 设备上为 Google），受该提供方隐私政策约束；小管家不保存音频。</p>
+  </div>
+
+  <div class="card">
+    <h2>数据保留与删除</h2>
+    <ul>
+      <li>你的数据会一直留在设备上，直到你主动删除。</li>
+      <li>删除的账目会进入回收站，保留 <strong>30 天</strong>，之后被彻底清除；你可随时恢复或彻底删除。</li>
+      <li>「一键清空」会立即彻底清除本地数据。</li>
+      <li>卸载 App 会连同沙盒数据一并移除。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>你的权利</h2>
+    <p>你对自己的数据拥有完全的控制权：你可以随时通过 Android 分享面板导出数据（JSON/CSV）、删除单条账目，或清空全部数据。你也可以随时在 Android 设置中撤回麦克风和通知权限。由于本应用不在服务器上保存你的记账数据副本，你也无需向我们提出任何申请——你的数据属于你，并始终与你在一起。语音音频不由本应用保存。</p>
+    <p>如果你有关于个人信息的请求、疑问或投诉（例如查阅、更正或删除数据），请发送邮件至 <a href="mailto:selfiearts@163.com">selfiearts@163.com</a>，我们会在 30 天内答复。尽管你的数据仅存储在你的设备上，我们仍会尽力提供协助。如你位于欧洲经济区、英国或其他有数据保护法的地区，你还有权向当地数据保护监管机构投诉。</p>
+  </div>
+
+  <div class="card">
+    <h2>儿童隐私</h2>
+    <p>小管家不面向 13 周岁以下（或你所在地区适用的年龄）的儿童，我们也不会在知情的情况下收集儿童的个人信息。本应用不建立儿童账户，也不收集儿童的个人信息；语音识别可能涉及第三方语音服务，详见上文。如果你认为某位儿童向我们提供了个人信息，请与我们联系，我们会采取适当措施。</p>
+  </div>
+
+  <div class="card">
+    <h2>本政策的变更</h2>
+    <p>我们可能不时更新本隐私政策。变更自发布时生效，页面顶部的「生效日期」即最新版本。我们建议你定期查阅。</p>
+  </div>
+
+  <div class="card">
+    <h2>联系我们</h2>
+    <p>小管家 App 由林素云（个人开发者）开发并运营。如对本政策或你的隐私有任何疑问，请联系：<a href="mailto:selfiearts@163.com">selfiearts@163.com</a></p>
+  </div>
+
+  <div class="date">© 2026 小管家 · 最后更新：2026年11月1日</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intendant — Politique de confidentialité</title>
+<style>
+  :root { --accent: #2ECC8F; --text: #1a1f24; --muted: #5b6570; --line: #e6e9ec; --bg: #ffffff; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Noto Sans", sans-serif; color: var(--text); background: #f5f6f8; line-height: 1.75; font-size: 16px; }
+  header { text-align: center; padding: 40px 20px 28px; background: var(--bg); border-bottom: 1px solid var(--line); }
+  header h1 { margin: 0; font-size: 24px; font-weight: 700; }
+  header .sub { color: var(--muted); margin-top: 8px; font-size: 14px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 64px; }
+  .card { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 24px 22px; margin-top: 18px; }
+  .card h2 { font-size: 18px; margin: 0 0 12px; color: var(--accent); }
+  .card h3 { font-size: 15.5px; margin: 18px 0 6px; }
+  .card p, .card li { margin: 8px 0; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  .muted { color: var(--muted); }
+  .date { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+  a { color: var(--accent); }
+  strong { font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Intendant — Politique de confidentialité</h1>
+  <div class="sub">Date d'entrée en vigueur : 1<sup>er</sup> novembre 2026</div>
+</header>
+
+<div class="wrap">
+
+  <div class="card">
+    <h2>Aperçu</h2>
+    <p>Intendant est une application de comptabilité personnelle minimaliste et <strong>locale</strong>. Notre promesse essentielle est simple : vos données comptables restent sur votre appareil. La présente politique de confidentialité explique quelles données l'application traite et comment.</p>
+    <p>L'enregistrement, la consultation et les rappels de vos données comptables fonctionnent <strong>entièrement hors ligne</strong>. L'application ne se connecte au réseau que dans les cas suivants : 1) lorsque vous achetez ou restaurez « Intendant Pro » via Google Play ; 2) lorsque la reconnaissance vocale du système et la reconnaissance sur l'appareil sont toutes deux indisponibles et qu'aucune reconnaissance vocale cloud n'est disponible, pour télécharger le modèle vocal hors ligne de la langue actuelle ; 3) lorsque vous utilisez la reconnaissance vocale, le service vocal système ou cloud peut se connecter au réseau. Voir ci-dessous le traitement de l'audio vocal.</p>
+  </div>
+
+  <div class="card">
+    <h2>Informations que nous ne collectons pas</h2>
+    <p>Intendant n'exploite aucun serveur backend et ne collecte ni ne stocke vos données comptables. La reconnaissance vocale peut être traitée par un service vocal système ou tiers, comme décrit ci-dessous. Nous ne vendons ni ne partageons vos données comptables avec des tiers. Plus précisément :</p>
+    <ul>
+      <li>Aucun système de compte ni d'inscription.</li>
+      <li>L'application ne collecte ni identifiants d'appareil ni identifiants publicitaires.</li>
+      <li>Aucun SDK d'analyse et aucun SDK publicitaire. Hormis Google Play Billing, le service vocal système et les services nécessaires à la reconnaissance vocale, l'application n'intègre aucun autre SDK réseau tiers.</li>
+      <li>L'application n'exploite ni serveur backend ni base de données cloud.</li>
+      <li>Aucune collecte de contacts, de localisation ou de données de navigation.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Données que vous saisissez (stockées localement)</h2>
+    <p>Les seules données détenues par l'application sont celles que vous saisissez vous-même : transactions, catégories, comptes, tags, budgets, factures récurrentes, modèles rapides et photos de reçus ou de pièces jointes. Toutes ces données comptables sont stockées <strong>uniquement</strong> dans le bac à sable local de l'application (Room) sur votre appareil et ne sont jamais téléversées vers un serveur Intendant. Voir « Autorisations demandées et leur objet » pour le traitement de l'audio vocal.</p>
+  </div>
+
+  <div class="card">
+    <h2>Stockage de vos données</h2>
+    <ul>
+      <li><strong>Sur l'appareil :</strong> les données sont stockées localement avec Room dans le bac à sable de l'application ; les pièces jointes et les sauvegardes locales sont également conservées dans le stockage privé de l'application.</li>
+      <li><strong>Sécurité :</strong> vos données sont conservées dans le bac à sable privé de l'application, protégées par l'isolation du bac à sable d'Android ainsi que par le verrouillage de l'écran et le chiffrement du stockage de votre appareil. Intendant ne transmet pas vos données comptables sur le réseau.</li>
+      <li><strong>Aucune synchronisation cloud :</strong> l'application n'effectue aucune synchronisation dans le cloud.</li>
+      <li><strong>Sauvegardes de l'appareil :</strong> si vous activez une sauvegarde au niveau du système (par exemple Google Drive ou la sauvegarde cloud du fabricant de votre téléphone) ou une sauvegarde sur ordinateur, les données de l'application peuvent être incluses dans cette sauvegarde système. Cela est entièrement contrôlé par vous dans les paramètres Android, et non par l'application.</li>
+      <li><strong>Sauvegarde automatique locale (Pro) :</strong> des instantanés quotidiens sont conservés dans le bac à sable de l'application (les 7 derniers par défaut). Ils sont également stockés uniquement en local.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Autorisations demandées et leur objet</h2>
+    <ul>
+      <li><strong>Microphone et reconnaissance vocale :</strong> utilisés uniquement pour la saisie vocale. La voix peut être traitée par le service vocal système, la reconnaissance sur l'appareil ou le modèle hors ligne local de l'application. Le service vocal système ou cloud peut se connecter au réseau et transmettre l'audio à son fournisseur pour transcription (sur la plupart des appareils Google Play, ce fournisseur est Google), et son traitement est régi par la politique de confidentialité de ce fournisseur. Intendant ne stocke pas l'audio. Si vous refusez l'autorisation microphone, la saisie au clavier fonctionne toujours.</li>
+      <li><strong>Pièces jointes :</strong> vous choisissez des images de reçus ou de factures via le sélecteur de fichiers/photos du système Android. L'application lit uniquement les images que vous sélectionnez et les stocke localement ; elle ne demande pas d'autorisation pour la caméra ou le stockage. Si vous n'en sélectionnez aucune, les pièces jointes restent facultatives et tout le reste fonctionne.</li>
+      <li><strong>Notifications :</strong> uniquement pour des rappels locaux (dépassement de budget, échéance de facture récurrente, rappel quotidien). Ce sont des notifications locales planifiées sur votre appareil — aucun envoi depuis un serveur. En cas de refus, les rappels dans l'application restent actifs.</li>
+      <li><strong>Accès réseau :</strong> utilisé uniquement pour les activités réseau décrites ci-dessous — achats et restauration via Google Play, téléchargement du modèle vocal hors ligne et reconnaissance vocale.</li>
+    </ul>
+    <p>Toutes les autorisations d'exécution sont demandées uniquement lors de la première utilisation de la fonction concernée, avec une explication. Le refus d'une autorisation n'affecte que cette fonction et ne bloque jamais la comptabilité de base.</p>
+  </div>
+
+  <div class="card">
+    <h2>Utilisation du réseau : achats/restauration, téléchargement du modèle hors ligne et reconnaissance vocale</h2>
+    <p>L'application ne se connecte au réseau que dans les cas suivants :</p>
+    <p>1) <strong>Achat ou restauration d'« Intendant Pro » via Google Play :</strong> le traitement des paiements, les transactions et les reçus sont entièrement gérés par Google ; Intendant ne voit, ne reçoit et ne stocke jamais vos informations de paiement, vos coordonnées bancaires ou votre adresse de facturation. Après l'achat, le droit est vérifié localement sur votre appareil et fonctionne hors ligne.</p>
+    <p>2) <strong>Téléchargement du modèle vocal hors ligne :</strong> lorsque la reconnaissance vocale du système et la reconnaissance sur l'appareil sont toutes deux indisponibles et qu'aucune reconnaissance vocale cloud n'est disponible, l'application télécharge le modèle vocal hors ligne de la langue actuelle depuis l'adresse officielle des modèles Vosk (alphacephei.com). Le téléchargement ne récupère que les fichiers du modèle ; il ne transmet et n'envoie aucune donnée comptable ni audio, et la reconnaissance s'effectue entièrement sur l'appareil.</p>
+    <p>3) <strong>Reconnaissance vocale :</strong> lorsque vous utilisez la reconnaissance vocale, le service vocal système ou cloud peut se connecter au réseau et transmettre l'audio à son fournisseur pour transcription (sur la plupart des appareils Google Play, ce fournisseur est Google), sous réserve de la politique de confidentialité du fournisseur ; Intendant ne stocke pas l'audio.</p>
+  </div>
+
+  <div class="card">
+    <h2>Conservation et suppression des données</h2>
+    <ul>
+      <li>Vos données restent sur votre appareil jusqu'à ce que vous les supprimiez.</li>
+      <li>Les entrées supprimées sont déplacées vers une corbeille et conservées pendant <strong>30 jours</strong>, après quoi elles sont définitivement effacées. Vous pouvez les restaurer ou les supprimer définitivement à tout moment.</li>
+      <li>« Tout effacer » supprime immédiatement et définitivement les données locales.</li>
+      <li>La désinstallation de l'application supprime l'application ainsi que les données de son bac à sable.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Vos droits</h2>
+    <p>Vous avez le contrôle total de vos données : vous pouvez les exporter (JSON/CSV) via le menu de partage Android, supprimer des entrées individuelles ou tout effacer à tout moment. Vous pouvez également révoquer à tout moment les autorisations relatives au microphone et aux notifications dans les Paramètres Android. Étant donné que l'application ne conserve aucune copie de vos données comptables sur un serveur, il n'y a rien à nous demander — vos données vous appartiennent et restent avec vous. L'application ne stocke pas l'audio vocal.</p>
+    <p>Pour toute demande, question ou réclamation relative à la confidentialité — par exemple concernant l'accès, la rectification ou la suppression de vos données —, écrivez-nous à <a href="mailto:selfiearts@163.com">selfiearts@163.com</a> et nous répondrons sous 30 jours. Nous vous aiderons dans la mesure du possible, même si vos données sont stockées uniquement sur votre appareil. Si vous résidez dans l'EEE, au Royaume-Uni ou dans une autre région dotée d'une législation sur la protection des données, vous avez également le droit de déposer une réclamation auprès de votre autorité de contrôle.</p>
+  </div>
+
+  <div class="card">
+    <h2>Confidentialité des enfants</h2>
+    <p>Intendant ne s'adresse pas aux enfants de moins de 13 ans (ou de l'âge applicable dans votre région), et nous ne collectons pas sciemment de données personnelles auprès d'enfants. L'application ne crée pas de comptes enfants et ne collecte pas de données personnelles d'enfants ; la reconnaissance vocale peut impliquer des services vocaux tiers, comme décrit ci-dessus. Si vous pensez qu'un enfant nous a fourni des données personnelles, contactez-nous et nous prendrons les mesures appropriées.</p>
+  </div>
+
+  <div class="card">
+    <h2>Modifications de la présente politique</h2>
+    <p>Nous pouvons mettre à jour la présente politique de confidentialité de temps à autre. Les modifications prennent effet dès leur publication ; la « date d'entrée en vigueur » en haut de page reflète la dernière version. Nous vous invitons à la consulter régulièrement.</p>
+  </div>
+
+  <div class="card">
+    <h2>Nous contacter</h2>
+    <p>L'application Intendant est développée et éditée par Suyun Lin, développeur indépendant. Pour toute question concernant cette politique ou votre vie privée, contactez-nous à : <a href="mailto:selfiearts@163.com">selfiearts@163.com</a></p>
+  </div>
+
+  <div class="date">© 2026 Intendant · Dernière mise à jour : 1<sup>er</sup> novembre 2026</div>
+</div>
+</body>
+</html>
