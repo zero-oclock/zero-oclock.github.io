@@ -49,7 +49,7 @@
   <div class="card">
     <h2>Aperçu</h2>
     <p>Intendant est une application de comptabilité personnelle minimaliste et <strong>locale</strong>. Notre promesse essentielle est simple : vos données comptables restent sur votre appareil. La présente politique de confidentialité explique quelles données l'application traite et comment.</p>
-    <p>L'enregistrement, la consultation et les rappels de vos données comptables fonctionnent <strong>entièrement hors ligne</strong>. L'application ne se connecte au réseau que dans les cas suivants : 1) lorsque vous achetez ou restaurez « Intendant Pro » via Google Play ; 2) lorsque la reconnaissance vocale du système et la reconnaissance sur l'appareil sont toutes deux indisponibles et qu'aucune reconnaissance vocale cloud n'est disponible, pour télécharger le modèle vocal hors ligne de la langue actuelle ; 3) lorsque vous utilisez la reconnaissance vocale, le service vocal système ou cloud peut se connecter au réseau. Voir ci-dessous le traitement de l'audio vocal.</p>
+    <p>L'enregistrement, la consultation et les rappels de vos données comptables fonctionnent <strong>entièrement hors ligne</strong>. L'application ne se connecte au réseau que dans les cas suivants : 1) lorsque vous achetez ou restaurez « Intendant Pro » via Google Play, ou lorsque l'application vérifie votre statut d'achat auprès de Google Play (y compris au démarrage) ; 2) lorsque la reconnaissance vocale du système et la reconnaissance sur l'appareil sont toutes deux indisponibles et qu'aucune reconnaissance vocale cloud n'est disponible, pour télécharger le modèle vocal hors ligne de la langue actuelle ; 3) lorsque vous utilisez la reconnaissance vocale, le service vocal système ou cloud peut se connecter au réseau. Voir ci-dessous le traitement de l'audio vocal.</p>
   </div>
 
   <div class="card">
@@ -66,7 +66,7 @@
 
   <div class="card">
     <h2>Données que vous saisissez (stockées localement)</h2>
-    <p>Les seules données détenues par l'application sont celles que vous saisissez vous-même : transactions, catégories, comptes, tags, budgets, factures récurrentes, modèles rapides et photos de reçus ou de pièces jointes. Toutes ces données comptables sont stockées <strong>uniquement</strong> dans le bac à sable local de l'application (Room) sur votre appareil et ne sont jamais téléversées vers un serveur Intendant. Voir « Autorisations demandées et leur objet » pour le traitement de l'audio vocal.</p>
+    <p>Les seules données détenues par l'application sont celles que vous saisissez vous-même : transactions, catégories, comptes, tags, budgets, factures récurrentes, modèles rapides et photos de reçus ou de pièces jointes. Toutes ces données comptables sont stockées <strong>uniquement</strong> dans le bac à sable local de l'application sur votre appareil (enregistrements dans Room, images des pièces jointes dans le stockage privé de l'application) et ne sont jamais téléversées vers un serveur Intendant. Voir « Autorisations demandées et leur objet » pour le traitement de l'audio vocal.</p>
   </div>
 
   <div class="card">
@@ -76,7 +76,7 @@
       <li><strong>Sécurité :</strong> vos données sont conservées dans le bac à sable privé de l'application, protégées par l'isolation du bac à sable d'Android ainsi que par le verrouillage de l'écran et le chiffrement du stockage de votre appareil. Intendant ne transmet pas vos données comptables sur le réseau.</li>
       <li><strong>Aucune synchronisation cloud :</strong> l'application n'effectue aucune synchronisation dans le cloud.</li>
       <li><strong>Sauvegardes de l'appareil :</strong> si vous activez une sauvegarde au niveau du système (par exemple Google Drive ou la sauvegarde cloud du fabricant de votre téléphone) ou une sauvegarde sur ordinateur, les données de l'application peuvent être incluses dans cette sauvegarde système. Cela est entièrement contrôlé par vous dans les paramètres Android, et non par l'application.</li>
-      <li><strong>Sauvegarde automatique locale (Pro) :</strong> des instantanés quotidiens sont conservés dans le bac à sable de l'application (les 7 derniers par défaut). Ils sont également stockés uniquement en local.</li>
+      <li><strong>Sauvegarde automatique locale (Pro, facultative) :</strong> si vous l'activez, des instantanés quotidiens sont conservés dans le bac à sable de l'application (les 7 plus récents sont conservés). Ils sont également stockés uniquement en local.</li>
     </ul>
   </div>
 
@@ -84,9 +84,9 @@
     <h2>Autorisations demandées et leur objet</h2>
     <ul>
       <li><strong>Microphone et reconnaissance vocale :</strong> utilisés uniquement pour la saisie vocale. La voix peut être traitée par le service vocal système, la reconnaissance sur l'appareil ou le modèle hors ligne local de l'application. Le service vocal système ou cloud peut se connecter au réseau et transmettre l'audio à son fournisseur pour transcription (sur la plupart des appareils Google Play, ce fournisseur est Google), et son traitement est régi par la politique de confidentialité de ce fournisseur. Intendant ne stocke pas l'audio. Si vous refusez l'autorisation microphone, la saisie au clavier fonctionne toujours.</li>
-      <li><strong>Pièces jointes :</strong> vous choisissez des images de reçus ou de factures via le sélecteur de fichiers/photos du système Android. L'application lit uniquement les images que vous sélectionnez et les stocke localement ; elle ne demande pas d'autorisation pour la caméra ou le stockage. Si vous n'en sélectionnez aucune, les pièces jointes restent facultatives et tout le reste fonctionne.</li>
-      <li><strong>Notifications :</strong> uniquement pour des rappels locaux (dépassement de budget, échéance de facture récurrente, rappel quotidien). Ce sont des notifications locales planifiées sur votre appareil — aucun envoi depuis un serveur. En cas de refus, les rappels dans l'application restent actifs.</li>
-      <li><strong>Accès réseau :</strong> utilisé uniquement pour les activités réseau décrites ci-dessous — achats et restauration via Google Play, téléchargement du modèle vocal hors ligne et reconnaissance vocale.</li>
+      <li><strong>Pièces jointes :</strong> vous choisissez des images de reçus ou de factures via le sélecteur de fichiers du système Android (sélecteur de documents). L'application lit uniquement les images que vous sélectionnez et les stocke localement ; elle ne demande pas d'autorisation pour la caméra ou le stockage. Si vous n'en sélectionnez aucune, les pièces jointes restent facultatives et tout le reste fonctionne.</li>
+      <li><strong>Notifications :</strong> uniquement pour des rappels locaux (dépassement de budget, échéance de facture récurrente, rappel quotidien). Ce sont des notifications locales planifiées sur votre appareil — aucun envoi depuis un serveur. Les rappels de dépassement de budget peuvent aussi être lus à voix haute par le service de synthèse vocale (TTS) du système de l'appareil, que vous pouvez désactiver dans les réglages des rappels. En cas de refus de l'autorisation de notification, les notifications ne s'affichent pas, mais vous pouvez toujours consulter vos budgets et entrées dans l'application, et la lecture vocale (si activée) ne dépend pas de cette autorisation.</li>
+      <li><strong>Accès réseau :</strong> utilisé uniquement pour les activités réseau décrites ci-dessous — achats, restauration et vérification du statut d'achat via Google Play, téléchargement du modèle vocal hors ligne et reconnaissance vocale.</li>
     </ul>
     <p>Toutes les autorisations d'exécution sont demandées uniquement lors de la première utilisation de la fonction concernée, avec une explication. Le refus d'une autorisation n'affecte que cette fonction et ne bloque jamais la comptabilité de base.</p>
   </div>
@@ -94,7 +94,7 @@
   <div class="card">
     <h2>Utilisation du réseau : achats/restauration, téléchargement du modèle hors ligne et reconnaissance vocale</h2>
     <p>L'application ne se connecte au réseau que dans les cas suivants :</p>
-    <p>1) <strong>Achat ou restauration d'« Intendant Pro » via Google Play :</strong> le traitement des paiements, les transactions et les reçus sont entièrement gérés par Google ; Intendant ne voit, ne reçoit et ne stocke jamais vos informations de paiement, vos coordonnées bancaires ou votre adresse de facturation. Après l'achat, le droit est vérifié localement sur votre appareil et fonctionne hors ligne.</p>
+    <p>1) <strong>Achat, restauration ou vérification de votre droit « Intendant Pro » via Google Play :</strong> l'application vérifie votre statut d'achat auprès de Google Play au démarrage et lorsque vous restaurez un achat. Le traitement des paiements, les transactions et les reçus sont entièrement gérés par Google ; Intendant ne voit, ne reçoit et ne stocke jamais vos informations de paiement, vos coordonnées bancaires ou votre adresse de facturation. Après l'achat, le droit est conservé et vérifié localement sur votre appareil via le cache d'achats local de Google Play et fonctionne hors ligne.</p>
     <p>2) <strong>Téléchargement du modèle vocal hors ligne :</strong> lorsque la reconnaissance vocale du système et la reconnaissance sur l'appareil sont toutes deux indisponibles et qu'aucune reconnaissance vocale cloud n'est disponible, l'application télécharge le modèle vocal hors ligne de la langue actuelle depuis l'adresse officielle des modèles Vosk (alphacephei.com). Le téléchargement ne récupère que les fichiers du modèle ; il ne transmet et n'envoie aucune donnée comptable ni audio, et la reconnaissance s'effectue entièrement sur l'appareil.</p>
     <p>3) <strong>Reconnaissance vocale :</strong> lorsque vous utilisez la reconnaissance vocale, le service vocal système ou cloud peut se connecter au réseau et transmettre l'audio à son fournisseur pour transcription (sur la plupart des appareils Google Play, ce fournisseur est Google), sous réserve de la politique de confidentialité du fournisseur ; Intendant ne stocke pas l'audio.</p>
   </div>
@@ -104,7 +104,7 @@
     <ul>
       <li>Vos données restent sur votre appareil jusqu'à ce que vous les supprimiez.</li>
       <li>Les entrées supprimées sont déplacées vers une corbeille et conservées pendant <strong>30 jours</strong>, après quoi elles sont définitivement effacées. Vous pouvez les restaurer ou les supprimer définitivement à tout moment.</li>
-      <li>« Tout effacer » supprime immédiatement et définitivement les données locales.</li>
+      <li>« Tout effacer » supprime immédiatement tous les enregistrements comptables de la base de données de l'application (transactions, catégories, comptes, budgets, factures récurrentes, modèles, tags, virements et corbeille). Les images de pièces jointes, les instantanés de sauvegarde locale déjà stockés dans le stockage privé de l'application et les modèles vocaux hors ligne téléchargés ne sont pas supprimés par cette action ; ils le sont lors de la désinstallation de l'application.</li>
       <li>La désinstallation de l'application supprime l'application ainsi que les données de son bac à sable.</li>
     </ul>
   </div>

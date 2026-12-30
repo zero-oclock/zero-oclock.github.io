@@ -49,7 +49,7 @@
   <div class="card">
     <h2>Overview</h2>
     <p>Steward is a minimalist, <strong>local-first</strong> personal bookkeeping app. Our core promise is simple: your bookkeeping data stays on your device. This Privacy Policy explains what data the app handles and how.</p>
-    <p>Storing, querying and reminding you about bookkeeping data works <strong>entirely offline</strong>. The app connects to the network only when: (1) you purchase or restore Steward Pro through Google Play; (2) system speech recognition and on-device recognition are both unavailable and no cloud speech recognition is available, so the app downloads the offline voice model for the current language; or (3) you use voice recognition, in which case the system or cloud speech service may connect to the network. See below for how speech audio is handled.</p>
+    <p>Storing, querying and reminding you about bookkeeping data works <strong>entirely offline</strong>. The app connects to the network only when: (1) you purchase or restore Steward Pro through Google Play, or the app checks your purchase status with Google Play (including at app launch); (2) system speech recognition and on-device recognition are both unavailable and no cloud speech recognition is available, so the app downloads the offline voice model for the current language; or (3) you use voice recognition, in which case the system or cloud speech service may connect to the network. See below for how speech audio is handled.</p>
   </div>
 
   <div class="card">
@@ -66,7 +66,7 @@
 
   <div class="card">
     <h2>Data you enter (stored locally)</h2>
-    <p>The only data the app holds is what you enter yourself: transactions, categories, accounts, tags, budgets, recurring bills, quick templates, and receipt or attachment photos. All of this bookkeeping data is stored <strong>only</strong> in the app's local sandbox (Room) on your device and is never uploaded to a Steward server. See "Permissions we request and why" for how speech audio is handled.</p>
+    <p>The only data the app holds is what you enter yourself: transactions, categories, accounts, tags, budgets, recurring bills, quick templates, and receipt or attachment photos. All of this bookkeeping data is stored <strong>only</strong> in the app's local sandbox on your device (records in Room, attachment images in the app's private storage) and is never uploaded to a Steward server. See "Permissions we request and why" for how speech audio is handled.</p>
   </div>
 
   <div class="card">
@@ -76,7 +76,7 @@
       <li><strong>Security:</strong> your data is kept inside the app's private sandbox, protected by Android's app sandbox isolation together with your device's own screen lock and storage encryption. Steward does not transmit your bookkeeping data over the network.</li>
       <li><strong>No cloud sync:</strong> the app performs no cloud synchronization of any kind.</li>
       <li><strong>Device backups:</strong> if you enable system-level backup (for example, Google Drive or your phone manufacturer's cloud backup) or a computer backup, app data may be included in that system-level backup. This is controlled entirely by you through Android settings and is not controlled by the app.</li>
-      <li><strong>Local automatic backup (Pro):</strong> daily snapshots are kept in the app sandbox (the last 7 by default). These are also stored locally only.</li>
+      <li><strong>Local automatic backup (Pro, optional):</strong> if you turn it on, daily snapshots are kept in the app sandbox (the 7 most recent are retained). These are also stored locally only.</li>
     </ul>
   </div>
 
@@ -84,9 +84,9 @@
     <h2>Permissions we request and why</h2>
     <ul>
       <li><strong>Microphone &amp; Speech:</strong> used only for voice entry. Speech may be processed by the system speech service, on-device recognition, or the app's local offline model. The system or cloud speech service may connect to the network and transmit audio to its provider for transcription (on most Google Play devices, that provider is Google), and its handling is governed by that provider's privacy policy. Steward does not store audio. If you decline the microphone permission, text entry still works.</li>
-      <li><strong>Attachments:</strong> you choose receipt or invoice images through the Android system file/photo picker. The app reads only the images you select and stores them locally; it does not request camera or storage permissions. If you do not select any, attachments remain optional and everything else still works.</li>
-      <li><strong>Notifications:</strong> used only for local reminders (budget overrun, recurring bill due, daily nudge). These are local notifications scheduled on your device — there is no server push. If you decline, in-app reminders still work.</li>
-      <li><strong>Network access:</strong> used only for the network activity described below — Google Play purchases and restore, offline voice model download, and speech recognition.</li>
+      <li><strong>Attachments:</strong> you choose receipt or invoice images through the Android system file picker (document picker). The app reads only the images you select and stores them locally; it does not request camera or storage permissions. If you do not select any, attachments remain optional and everything else still works.</li>
+      <li><strong>Notifications:</strong> used only for local reminders (budget overrun, recurring bill due, daily nudge). These are local notifications scheduled on your device — there is no server push. Over-budget reminders may also be read aloud through the device's system text-to-speech (TTS) service, which you can turn off in reminder settings. If you decline the notification permission, notifications are not shown, but you can still check budgets and entries in the app, and voice read-aloud (if enabled) does not depend on this permission.</li>
+      <li><strong>Network access:</strong> used only for the network activity described below — Google Play purchases, restore and purchase-status checks, offline voice model download, and speech recognition.</li>
     </ul>
     <p>All runtime permissions are requested only when the relevant feature is first used, together with an explanation. Declining a permission affects only that feature and never blocks core bookkeeping.</p>
   </div>
@@ -94,7 +94,7 @@
   <div class="card">
     <h2>Network use: purchases and restore, offline model download, and speech recognition</h2>
     <p>The app connects to the network only in the following cases:</p>
-    <p>(1) <strong>Purchasing or restoring Steward Pro through Google Play:</strong> payment processing, transactions and receipts are handled entirely by Google. Steward does not see, receive or store your payment information, card details or billing address. After a purchase, the entitlement is verified locally on your device and works offline.</p>
+    <p>(1) <strong>Purchasing, restoring or checking your Steward Pro entitlement through Google Play:</strong> the app checks your purchase status with Google Play when it starts and when you restore a purchase. Payment processing, transactions and receipts are handled entirely by Google. Steward does not see, receive or store your payment information, card details or billing address. After a purchase, the entitlement is stored and checked locally on your device through Google Play's local purchase cache and works offline.</p>
     <p>(2) <strong>Offline voice model download:</strong> when system speech recognition and on-device recognition are both unavailable and no cloud speech recognition is available, the app downloads the offline voice model for the current language from the official Vosk model address (alphacephei.com). The download fetches only model files; it carries and uploads no bookkeeping data or audio, and recognition runs entirely on-device.</p>
     <p>(3) <strong>Speech recognition:</strong> when you use voice recognition, the system or cloud speech service may connect to the network and transmit audio to its provider for transcription (on most Google Play devices, that provider is Google), subject to that provider's privacy policy. Steward does not store audio.</p>
   </div>
@@ -104,7 +104,7 @@
     <ul>
       <li>Your data remains on your device until you delete it.</li>
       <li>Deleted entries are moved to a recycle bin and kept for <strong>30 days</strong>, after which they are permanently erased. You can restore or permanently delete them at any time.</li>
-      <li>"Clear all data" permanently erases local data immediately.</li>
+      <li>"Clear all data" immediately removes all bookkeeping records from the app's database (transactions, categories, accounts, budgets, recurring bills, templates, tags, transfers and the recycle bin). Attachment images, local backup snapshots already saved in the app's private storage, and downloaded offline voice models are not deleted by this action; uninstalling the app removes them.</li>
       <li>Uninstalling the app removes the app and its sandbox data.</li>
     </ul>
   </div>

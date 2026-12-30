@@ -49,7 +49,7 @@
   <div class="card">
     <h2>Überblick</h2>
     <p>Verwalter ist eine minimalistische, <strong>lokal ausgerichtete</strong> Buchhaltungs-App. Unser Kernversprechen ist einfach: Deine Buchhaltungsdaten bleiben auf deinem Gerät. Diese Datenschutzerklärung erläutert, welche Daten die App verarbeitet und wie.</p>
-    <p>Das Speichern, Abfragen und Erinnern von Buchhaltungsdaten erfolgt <strong>vollständig offline</strong>. Die App stellt nur in folgenden Fällen eine Netzwerkverbindung her: 1) wenn du „Verwalter Pro“ über Google Play kaufst oder wiederherstellst; 2) wenn weder die System-Spracherkennung noch die geräteinterne Erkennung verfügbar ist und keine Cloud-Spracherkennung zur Verfügung steht, um das Offline-Sprachmodell für die aktuelle Sprache herunterzuladen; oder 3) wenn du die Spracherkennung verwendest und der System- oder Cloud-Sprachdienst eine Netzwerkverbindung herstellt. Wie Sprachaufnahmen verarbeitet werden, erfährst du unten.</p>
+    <p>Das Speichern, Abfragen und Erinnern von Buchhaltungsdaten erfolgt <strong>vollständig offline</strong>. Die App stellt nur in folgenden Fällen eine Netzwerkverbindung her: 1) wenn du „Verwalter Pro“ über Google Play kaufst oder wiederherstellst oder die App deinen Kaufstatus bei Google Play abfragt (auch beim App-Start); 2) wenn weder die System-Spracherkennung noch die geräteinterne Erkennung verfügbar ist und keine Cloud-Spracherkennung zur Verfügung steht, um das Offline-Sprachmodell für die aktuelle Sprache herunterzuladen; oder 3) wenn du die Spracherkennung verwendest und der System- oder Cloud-Sprachdienst eine Netzwerkverbindung herstellt. Wie Sprachaufnahmen verarbeitet werden, erfährst du unten.</p>
   </div>
 
   <div class="card">
@@ -66,7 +66,7 @@
 
   <div class="card">
     <h2>Von dir eingegebene Daten (nur lokal gespeichert)</h2>
-    <p>Die einzigen Daten, die die App speichert, sind die von dir eingegebenen Inhalte: Transaktionen, Kategorien, Konten, Tags, Budgets, wiederkehrende Rechnungen, Schnellvorlagen sowie Beleg- oder Anhangsphotos. Alle diese Buchhaltungsdaten werden <strong>ausschließlich</strong> in der lokalen App-Sandbox (Room) auf deinem Gerät gespeichert und niemals auf einen Verwalter-Server hochgeladen. Wie Sprachaufnahmen verarbeitet werden, erfährst du unter „Berechtigungen, die wir anfragen – und warum“.</p>
+    <p>Die einzigen Daten, die die App speichert, sind die von dir eingegebenen Inhalte: Transaktionen, Kategorien, Konten, Tags, Budgets, wiederkehrende Rechnungen, Schnellvorlagen sowie Beleg- oder Anhangsphotos. Alle diese Buchhaltungsdaten werden <strong>ausschließlich</strong> in der lokalen App-Sandbox auf deinem Gerät gespeichert (Einträge in Room, Anhangsbilder im privaten Speicher der App) und niemals auf einen Verwalter-Server hochgeladen. Wie Sprachaufnahmen verarbeitet werden, erfährst du unter „Berechtigungen, die wir anfragen – und warum“.</p>
   </div>
 
   <div class="card">
@@ -76,7 +76,7 @@
       <li><strong>Sicherheit:</strong> Deine Daten liegen in der privaten Sandbox der App und sind durch die App-Sandbox-Isolation von Android sowie die Displaysperre und Speicherverschlüsselung deines Geräts geschützt. Verwalter überträgt deine Buchhaltungsdaten nicht über das Netzwerk.</li>
       <li><strong>Keine Cloud-Synchronisierung:</strong> Die App führt keinerlei Cloud-Synchronisierung durch.</li>
       <li><strong>Geräte-Backups:</strong> Wenn du ein systemweites Backup (z. B. Google Drive oder die Cloud-Sicherung deines Geräteherstellers) oder ein Computer-Backup aktivierst, können App-Daten in diesem systemweiten Backup enthalten sein. Dies steuerst du vollständig über die Android-Einstellungen und nicht über die App.</li>
-      <li><strong>Lokales automatisches Backup (Pro):</strong> Tägliche Snapshots werden in der App-Sandbox aufbewahrt (standardmäßig die letzten 7). Auch diese werden nur lokal gespeichert.</li>
+      <li><strong>Lokales automatisches Backup (Pro, optional):</strong> Wenn du es aktivierst, werden tägliche Snapshots in der App-Sandbox aufbewahrt (die letzten 7 werden behalten). Auch diese werden nur lokal gespeichert.</li>
     </ul>
   </div>
 
@@ -84,9 +84,9 @@
     <h2>Berechtigungen, die wir anfragen – und warum</h2>
     <ul>
       <li><strong>Mikrofon &amp; Spracherkennung:</strong> Nur für die Spracheingabe. Sprache kann vom System-Sprachdienst, von der geräteinternen Erkennung oder vom lokalen Offline-Modell der App verarbeitet werden. Der System- oder Cloud-Sprachdienst kann eine Netzwerkverbindung herstellen und Audio zur Transkription an seinen Anbieter übertragen (auf den meisten Google-Play-Geräten ist dieser Anbieter Google); die Verarbeitung unterliegt der Datenschutzerklärung des Anbieters. Verwalter speichert kein Audio. Wenn du die Mikrofonberechtigung ablehnst, funktioniert die Texteingabe weiterhin.</li>
-      <li><strong>Anhänge:</strong> Du wählst Beleg- oder Rechnungsbilder über die Android-Systemdatei-/Fotowahl aus. Die App liest nur die von dir ausgewählten Bilder und speichert sie lokal; sie fordert keine Kamera- oder Speicherberechtigungen an. Wenn du keine auswählst, bleiben Anhänge optional und alles andere funktioniert weiterhin.</li>
-      <li><strong>Mitteilungen:</strong> Nur für lokale Erinnerungen (Budgetüberschreitung, fällige wiederkehrende Rechnung, tägliche Erinnerung). Dies sind lokale Benachrichtigungen auf deinem Gerät – es gibt keinen Server-Push. Wenn du ablehnst, funktionieren die In-App-Erinnerungen weiterhin.</li>
-      <li><strong>Netzwerkzugriff:</strong> Wird nur für die unten beschriebene Netzwerknutzung verwendet – Käufe und Wiederherstellung über Google Play, den Download des Offline-Sprachmodells und die Spracherkennung.</li>
+      <li><strong>Anhänge:</strong> Du wählst Beleg- oder Rechnungsbilder über die Android-Systemdateiauswahl (Dokumentauswahl) aus. Die App liest nur die von dir ausgewählten Bilder und speichert sie lokal; sie fordert keine Kamera- oder Speicherberechtigungen an. Wenn du keine auswählst, bleiben Anhänge optional und alles andere funktioniert weiterhin.</li>
+      <li><strong>Mitteilungen:</strong> Nur für lokale Erinnerungen (Budgetüberschreitung, fällige wiederkehrende Rechnung, tägliche Erinnerung). Dies sind lokale Benachrichtigungen auf deinem Gerät – es gibt keinen Server-Push. Erinnerungen bei Budgetüberschreitung können außerdem über den systemeigenen Text-to-Speech-Dienst (TTS) des Geräts vorgelesen werden; dies kannst du in den Erinnerungseinstellungen ausschalten. Wenn du die Mitteilungsberechtigung ablehnst, werden keine Mitteilungen angezeigt, du kannst Budgets und Einträge aber weiterhin in der App einsehen, und die Sprachausgabe (falls aktiviert) hängt nicht von dieser Berechtigung ab.</li>
+      <li><strong>Netzwerkzugriff:</strong> Wird nur für die unten beschriebene Netzwerknutzung verwendet – Käufe, Wiederherstellung und Abfrage des Kaufstatus über Google Play, den Download des Offline-Sprachmodells und die Spracherkennung.</li>
     </ul>
     <p>Alle Laufzeitberechtigungen werden erst bei der ersten Nutzung der jeweiligen Funktion zusammen mit einer Erklärung angefragt. Die Ablehnung einer Berechtigung betrifft nur diese Funktion und blockiert die Kernbuchhaltung nicht.</p>
   </div>
@@ -94,7 +94,7 @@
   <div class="card">
     <h2>Netzwerknutzung: Kauf/Wiederherstellung, Offline-Modell-Download und Spracherkennung</h2>
     <p>Die App stellt nur in folgenden Fällen eine Netzwerkverbindung her:</p>
-    <p>1) <strong>Kauf oder Wiederherstellung von „Verwalter Pro“ über Google Play:</strong> Zahlungsabwicklung, Transaktionen und Belege werden vollständig von Google verarbeitet. Verwalter sieht, empfängt oder speichert deine Zahlungsinformationen, Kartendaten oder Rechnungsadresse nicht. Nach dem Kauf wird die Berechtigung lokal auf deinem Gerät verifiziert und funktioniert offline.</p>
+    <p>1) <strong>Kauf, Wiederherstellung oder Abfrage der „Verwalter Pro“-Berechtigung über Google Play:</strong> Die App fragt deinen Kaufstatus bei Google Play beim Start und beim Wiederherstellen eines Kaufs ab. Zahlungsabwicklung, Transaktionen und Belege werden vollständig von Google verarbeitet. Verwalter sieht, empfängt oder speichert deine Zahlungsinformationen, Kartendaten oder Rechnungsadresse nicht. Nach dem Kauf wird die Berechtigung über den lokalen Kauf-Cache von Google Play auf deinem Gerät gespeichert und dort verifiziert und funktioniert offline.</p>
     <p>2) <strong>Download des Offline-Sprachmodells:</strong> Wenn weder die System-Spracherkennung noch die geräteinterne Erkennung verfügbar ist und keine Cloud-Spracherkennung zur Verfügung steht, lädt die App das Offline-Sprachmodell für die aktuelle Sprache von der offiziellen Vosk-Modelladresse (alphacephei.com) herunter. Der Download lädt nur Modelldateien herunter; er überträgt und lädt keine Buchhaltungsdaten oder Audio hoch, und die Erkennung läuft vollständig auf dem Gerät.</p>
     <p>3) <strong>Spracherkennung:</strong> Wenn du die Spracherkennung verwendest, kann der System- oder Cloud-Sprachdienst eine Netzwerkverbindung herstellen und Audio zur Transkription an seinen Anbieter übertragen (auf den meisten Google-Play-Geräten ist dieser Anbieter Google); es gilt die Datenschutzerklärung des Anbieters. Verwalter speichert kein Audio.</p>
   </div>
@@ -104,7 +104,7 @@
     <ul>
       <li>Deine Daten bleiben auf deinem Gerät, bis du sie löschst.</li>
       <li>Gelöschte Einträge werden in einen Papierkorb verschoben und <strong>30 Tage</strong> aufbewahrt, danach dauerhaft gelöscht. Du kannst sie jederzeit wiederherstellen oder endgültig löschen.</li>
-      <li>„Alle Daten löschen“ löscht die lokalen Daten sofort und dauerhaft.</li>
+      <li>„Alle Daten löschen“ entfernt sofort alle Buchhaltungseinträge aus der Datenbank der App (Transaktionen, Kategorien, Konten, Budgets, wiederkehrende Rechnungen, Vorlagen, Tags, Überweisungen und den Papierkorb). Bereits im privaten Speicher der App gespeicherte Anhangsbilder, lokale Backup-Snapshots und heruntergeladene Offline-Sprachmodelle werden dadurch nicht gelöscht; sie werden erst beim Deinstallieren der App entfernt.</li>
       <li>Das Deinstallieren der App entfernt die App samt ihren Sandbox-Daten.</li>
     </ul>
   </div>
